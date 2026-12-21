@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="description" content="Privacy Policy and Terms of Service for Hamster Sling, a slingshot arcade game for iOS and Android.">
+<meta name="theme-color" content="#24A6E8">
+<title>Hamster Sling — Legal</title>
+<link rel="icon" href="icon.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+  .home { text-align: center; }
+  /* Іконка гри квадратна й непрозора: менша, із заокругленими кутами, як на телефоні. */
+  .home .brand {
+    width: min(200px, 56%); margin: 0 auto 18px;
+    border-radius: 22%; box-shadow: 0 6px 0 var(--cream-d);
+  }
+  .home .tagline {
+    font-family: var(--display); font-weight: 500;
+    font-size: clamp(17px, 3.4vw, 20px); color: var(--muted);
+    margin: 0 auto 30px; max-width: 34ch; text-wrap: balance;
+  }
+
+  /* Кнопки з «натисканим» нижнім краєм — та сама форма, що в ігровому UI. */
+  .picks { display: grid; gap: 16px; margin: 0 0 34px; }
+  .pick {
+    display: block; text-align: left; text-decoration: none;
+    padding: 18px 22px; border-radius: 18px;
+    color: #fff; font-weight: 700;
+    background: var(--pink); box-shadow: 0 6px 0 #A32620;
+    transition: transform .08s ease, box-shadow .08s ease;
+  }
+  .pick.two { background: var(--royal); box-shadow: 0 6px 0 #18498F; }
+  .pick:hover { color: #fff; transform: translateY(2px); box-shadow: 0 4px 0 #A32620; }
+  .pick.two:hover { box-shadow: 0 4px 0 #18498F; }
+  .pick:active { transform: translateY(6px); box-shadow: 0 0 0 #A32620; }
+  .pick b { font-family: var(--display); font-weight: 600; font-size: 21px; display: block; }
+  .pick span { display: block; font-weight: 600; font-size: 15px; opacity: .94; margin-top: 3px; }
+
+  /* Коротко про основні категорії даних гри. */
+  .collects { margin: 0 0 8px; }
+  .collects h2 { font-size: 18px; margin: 0 0 14px; }
+  .collects h2::after { margin-left: auto; margin-right: auto; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  .chip {
+    background: #fff; border: 2px solid var(--cream-d); border-radius: 999px;
+    padding: 8px 16px; font-weight: 700; font-size: 14.5px; color: var(--ink);
+    box-shadow: 0 3px 0 var(--cream-d);
+  }
+  .chip i { font-style: normal; margin-right: 7px; }
+  .no {
+    margin: 18px auto 0; max-width: 46ch; font-size: 15px; color: var(--muted); font-weight: 600;
+  }
+  footer { text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <main class="panel home">
+    <img class="brand" src="logo.png" alt="Hamster Sling" width="256" height="256">
+    <p class="tagline">Pull the sling, launch the hamster, glide all the way down the toy track. Legal bits live here.</p>
+
+    <div class="picks">
+      <a class="pick" href="privacy.html">
+        <b>Privacy Policy</b>
+        <span>What the game collects, who it goes to, and how to get it deleted.</span>
+      </a>
+      <a class="pick two" href="terms.html">
+        <b>Terms of Service &amp; EULA</b>
+        <span>Your licence, your purchases, and where your save file lives.</span>
+      </a>
+    </div>
+
+    <div class="collects">
+      <h2>What Hamster Sling actually collects</h2>
+      <div class="chips">
+        <span class="chip"><i>📺</i>Ad identifiers</span>
+        <span class="chip"><i>📊</i>Gameplay analytics</span>
+        <span class="chip"><i>🐞</i>Crash reports</span>
+        <span class="chip"><i>🛒</i>Purchase records</span>
+        <span class="chip"><i>📱</i>Device &amp; diagnostics</span>
+      </div>
+      <p class="no">No account, no password, no login, no server of ours. Your progress stays on your device; there is no cloud save.</p>
+    </div>
+
+    <p class="updated">Last updated: 21 December 2026</p>
+
+    <footer>
+      Operated by Dryhola Mark, individual entrepreneur (FOP), Ukraine<br>
+      <a href="mailto:mdgametechnology@gmail.com">mdgametechnology@gmail.com</a>
+    </footer>
+  </main>
+</div>
+</body>
+</html>
